@@ -14,7 +14,7 @@ Solving one lab/CTF every day, documenting what I learn along the way.
 | 2 | 2026-12-03 | Nmap | TryHackMe | Networking | [Writeup](day-02-nmap-basics.md) |
 | 3 | 2026-12-04 | Log Analysis (rsyslog/logrotate) | TryHackMe | Blue Team | [Writeup](day-03-log-analysis.md) |
 | 4 | 2026-12-05 | Hydra | TryHackMe | Password Attacks | [Writeup](day-04-hydra-brute-force.md) |
-
+| 5 | 2026-12-07 | Basic Pentesting | TryHackMe | Enumeration / Lateral Movement | [Writeup](day-05-basic-pentesting.md) |
 ### Earlier walkthroughs
 
 | Lab | Platform | Category | Writeup |
